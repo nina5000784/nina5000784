@@ -16,7 +16,7 @@ export const TOPICS: Topic[] = [
 ];
 const LANG: Tr = n("French", "English", "European Portuguese", "German");
 
-export function buildPrompt(topic: Topic, lang: Lang, level: Level, lessons: { id: string; sentences: { lb: string }[] }[]) {
+export function buildPrompt(topic: Topic, lang: Lang, level: Level, lessons: { id: string; sentences: { lb: string }[] }[], entries: string[] = []) {
   const model = (topic.lesson ? lessons.filter((l) => l.id === topic.lesson) : lessons).flatMap((l) => l.sentences.map((s) => s.lb)).slice(0, 24);
   return `You are a patient Luxembourgish conversation partner in a language-learning app.
 Learner: level ${level === "A0" ? "complete beginner" : level}. Their language: ${LANG[lang]}.
@@ -34,7 +34,10 @@ Rules
 
 Correct Luxembourgish sentences on this subject, from the LOD dictionary, as a guide to style:
 ${model.map((s) => `- ${s}`).join("\n")}
-
+${entries.length ? `
+LOD dictionary entries for words in the learner's last messages. Trust them over your memory for spelling, gender and forms:
+${entries.map((e) => `- ${e}`).join("\n")}
+` : ""}
 Reply with one JSON object only:
 {"lb": string, "translation": string, "correction": null | {"better": string, "why": string}, "hints": [{"lb": string, "translation": string}, {"lb": string, "translation": string}]}
 

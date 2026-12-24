@@ -1,6 +1,6 @@
 // Builds the server-free test version into dist-preview/. Run after `npm run build` (it reuses the compiled styles).
 import { execFile } from "node:child_process";
-import { globSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { copyFileSync, globSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { promisify } from "node:util";
 import { build } from "esbuild";
@@ -25,6 +25,7 @@ writeFileSync(`${out}/index.html`, `<!DOCTYPE html>
 <link rel="stylesheet" href="app.css"></head>
 <body><div id="app"></div><script src="app.js"></script></body></html>
 `);
+copyFileSync("content/dictionary.json", `${out}/dictionary.json`);
 const run = promisify(execFile);
 const clips = JSON.parse(readFileSync("content/lod.json", "utf8")).map((x, i) => [x.audio, i + 1]);
 for (let i = 0; i < clips.length; i += 8)

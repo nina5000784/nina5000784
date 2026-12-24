@@ -7,7 +7,7 @@ import { chromium } from "playwright-core";
 
 const SHOTS = process.env.SHOTS;
 if (SHOTS) mkdirSync(SHOTS, { recursive: true });
-const TYPES = { html: "text/html", js: "text/javascript", css: "text/css", mp3: "audio/mpeg" };
+const TYPES = { json: "application/json", html: "text/html", js: "text/javascript", css: "text/css", mp3: "audio/mpeg" };
 const srv = createServer((q, r) => {
   const f = q.url === "/" ? "/index.html" : q.url;
   try { const b = readFileSync("dist-preview" + f); r.writeHead(200, { "content-type": TYPES[f.split(".").pop()] }).end(b); } catch { r.writeHead(404).end(); }
@@ -94,15 +94,15 @@ try {
   await p.goto(`${U}#speaking`); await p.getByRole("timer").waitFor(); await fits(p, "speaking");
   await p.goto(`${U}#exam`); await click(p, "Start"); await p.getByRole("timer").waitFor(); await fits(p, "exam");
   // Conversation: Claude is replaced by fixed answers here.
-  await p.goto(`${U}#chat`); await click(p, "In the shop");
+  await p.goto(`${U}#chat`); await p.getByText("compared with LOD").waitFor(); await click(p, "In the shop");
   await p.getByText("Claude is not available here").waitFor();
   await p.evaluate(() => {
     window.asked = [];
-    const turn = (lb, correction) => ({ lb, translation: "T", correction, hints: [{ lb: "Jo", translation: "Yes" }] });
+    const turn = (lb, correction) => ({ lb, translation: "T", correction, hints: [{ lb: "Jo, e Kaffi", translation: "Yes" }] });
     window.claude = { use: async () => ({ json: async (m) => {
       window.asked.push(m);
       if (window.asked.length === 2) throw { code: "rate_limited" };
-      return m.length === 1 ? turn("Moien! Wat ass de Präis?", null) : turn("Merci!", { better: "Ech kafen <b>Brout</b>.", why: "Why" });
+      return m.length === 1 ? turn("Moien! Wat ass de Präis?", null) : turn("Merci! Xyzwort", { better: "Ech kafen <b>Brout</b>.", why: "Why" });
     } }) };
   });
   await click(p, "Try again");
@@ -110,6 +110,8 @@ try {
   await p.getByText("Help me answer").click(); await p.getByRole("button", { name: /^Jo/ }).click();
   await click(p, "Send"); await p.getByText("Limit reached").waitFor(); await click(p, "Try again");
   await p.getByText("Ech kafen <b>Brout</b>.").waitFor(); await fits(p, "chat"); await shot("chat");
+  await p.getByText("Not found in LOD").waitFor(); assert.match(await p.locator("main").innerText(), /mistake\): Xyzwort\n/);
+  assert.match(await p.evaluate(() => window.asked.at(-1)[0].content), /LOD dictionary entries[^]*\n- Kaffi \(/);
   const roles = await p.evaluate(() => window.asked.at(-1).map((m) => m.role).join());
   assert.equal(roles, "user,assistant,user");
   const q = await open();
