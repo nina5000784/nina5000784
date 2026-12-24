@@ -1,5 +1,6 @@
 // Checks the server-free test version. usage: npm run build && npm run build:preview && npm run test:preview
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
 import { mkdirSync, readFileSync, readdirSync } from "node:fs";
 import { createServer } from "node:http";
 import { chromium } from "playwright-core";
@@ -39,10 +40,14 @@ try {
   assert.equal(await p.locator('a[href^="#lesson-"]').evaluateAll((a) => new Set(a.map((x) => x.hash)).size), ids.length);
   const bad = await p.evaluate(async (fs) => {
     const c = new OfflineAudioContext(1, 1, 44100), bad = [];
-    await Promise.all(fs.map(async (f) => { try { if ((await c.decodeAudioData(await (await fetch("audio/" + f)).arrayBuffer())).duration < 0.3) bad.push(f); } catch { bad.push(f); } }));
+    await Promise.all(fs.map(async (f) => { try { if ((await c.decodeAudioData(await (await fetch("a/" + f)).arrayBuffer())).duration < 0.3) bad.push(f); } catch { bad.push(f); } }));
     return bad;
-  }, readdirSync("dist-preview/audio"));
+  }, readdirSync("dist-preview/a"));
   assert.deepEqual(bad, []);
+  // Each numbered file is the recording it claims to be (same length as the original).
+  const lod = JSON.parse(readFileSync("content/lod.json", "utf8"));
+  const len = (f) => Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]));
+  for (const [i, x] of lod.entries()) { const d = len(`dist-preview/a/${i + 1}.mp3`) - len(`content/audio/${x.audio}.ogg`); assert.ok(Math.abs(d) < 0.15, `${x.lb}: ${d}`); }
   console.log("ok    home and all recordings");
   for (const id of ids) {
     await p.goto(`${U}#lesson-${id}`);

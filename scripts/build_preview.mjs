@@ -1,12 +1,13 @@
 // Builds the server-free test version into dist-preview/. Run after `npm run build` (it reuses the compiled styles).
 import { execFile } from "node:child_process";
-import { existsSync, globSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { globSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { promisify } from "node:util";
 import { build } from "esbuild";
 
 const out = "dist-preview";
-mkdirSync(`${out}/audio`, { recursive: true });
+rmSync(out, { recursive: true, force: true });
+mkdirSync(`${out}/a`, { recursive: true });
 const alias = { "@/lib/client": "preview/client.ts", "@/lib/clip": "preview/clip.ts", "next/link": "preview/shims.tsx", "next/navigation": "preview/shims.tsx" };
 await build({
   entryPoints: ["preview/main.tsx"], outfile: `${out}/app.js`, bundle: true, format: "iife", target: "es2022", jsx: "automatic", charset: "utf8",
@@ -25,7 +26,7 @@ writeFileSync(`${out}/index.html`, `<!DOCTYPE html>
 <body><div id="app"></div><script src="app.js"></script></body></html>
 `);
 const run = promisify(execFile);
-const todo = JSON.parse(readFileSync("content/lod.json", "utf8")).map((x) => x.audio).filter((a) => !existsSync(`${out}/audio/${a}.mp3`));
-for (let i = 0; i < todo.length; i += 8)
-  await Promise.all(todo.slice(i, i + 8).map((a) => run("ffmpeg", ["-v", "error", "-y", "-i", `content/audio/${a}.ogg`, "-ac", "1", "-b:a", "64k", `${out}/audio/${a}.mp3`])));
+const clips = JSON.parse(readFileSync("content/lod.json", "utf8")).map((x, i) => [x.audio, i + 1]);
+for (let i = 0; i < clips.length; i += 8)
+  await Promise.all(clips.slice(i, i + 8).map(([a, n]) => run("ffmpeg", ["-v", "error", "-y", "-i", `content/audio/${a}.ogg`, "-ac", "1", "-b:a", "64k", `${out}/a/${n}.mp3`])));
 console.log("built", out);
