@@ -17,6 +17,7 @@ import { translator, type Lang } from "@/lib/i18n";
 import spec from "../content/lessons.json";
 import lod from "../content/lod.json";
 import { getState, luxDay, reset } from "./client";
+import { Chat, ChatCard } from "./chat";
 import { useHash } from "./shims";
 
 type Tr = Record<Lang, string>;
@@ -56,13 +57,14 @@ function Screen({ hash, lang }: { hash: string; lang: Lang }) {
   if (hash === "cards") return <Flashcards initial={due.slice(0, 30).map((id) => word(id, lang))} lang={lang} />;
   if (hash === "speaking") return <Speaking lang={lang} consents={consents} minutes={exam.speakingPartMinutes.value} phrases={spec.speaking.map((x): Phrase => ({ ...sentence(x, lang), for: x.for as Phrase["for"] }))} />;
   if (hash === "exam") return <div className="space-y-5"><H1>{t("exam")}</H1><Mock lang={lang} consents={consents} questions={spec.listening.map((x, i): Question => ({ id: `q${i}`, lb: x.lb, q: x.q[lang], options: x.o[lang], answer: x.answer, audio: sentence(x as unknown as Src, lang).audio! }))}><ExamRules t={t} /></Mock></div>;
+  if (hash === "chat") return <Chat lang={lang} level={s.profile!.level} />;
   if (hash === "more") return <More lang={lang} />;
   const skills = [...new Set(s.activity.map((a) => a.skill))].map((skill) => {
     const a = s.activity.filter((x) => x.skill === skill), sc = a.flatMap((x) => (x.score === null ? [] : [x.score]));
     return { skill, n: a.length, score: sc.length ? sc.reduce((p, c) => p + c, 0) / sc.length : null };
   });
   const p = s.profile!;
-  return <><p className="text-sm text-muted">{t("testNotice")}</p><HomeView lang={lang} l={{ level: p.level, exam_date: p.examDate, minutes_per_day: p.minutes }} today={luxDay()}
+  return <><p className="text-sm text-muted">{t("testNotice")}</p><ChatCard lang={lang} /><HomeView lang={lang} l={{ level: p.level, exam_date: p.examDate, minutes_per_day: p.minutes }} today={luxDay()}
     ls={spec.lessons.map((l) => ({ id: l.id, level: l.level, title: l.title[lang], done: s.done.includes(l.id) }))}
     st={{ days: s.activity.map((a) => a.day), skills, due: due.length }} /></>;
 }

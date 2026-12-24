@@ -44,3 +44,5 @@ All in `src/config/exam.ts`, each with its source and last-checked date. The fee
 ## Test version without a server
 
 `npm run build && npm run build:preview` writes `dist-preview/`: one page with the same lessons, cards, speaking and mock exam. Progress stays in the visitor's browser. It has no accounts, offline mode, teacher page or transcript check. `npm run test:preview` checks it at phone width.
+
+The test version also has a conversation screen (`preview/chat.tsx`). It asks Claude through the claude.ai page, on the visitor's own account. The full app does not have it yet: that needs a server route and an API key. Its Luxembourgish is written by AI, is labelled as such, and is never stored as lesson content.

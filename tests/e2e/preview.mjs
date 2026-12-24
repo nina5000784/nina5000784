@@ -93,6 +93,25 @@ try {
   await p.getByText("29 to review").waitFor();
   await p.goto(`${U}#speaking`); await p.getByRole("timer").waitFor(); await fits(p, "speaking");
   await p.goto(`${U}#exam`); await click(p, "Start"); await p.getByRole("timer").waitFor(); await fits(p, "exam");
+  // Conversation: Claude is replaced by fixed answers here.
+  await p.goto(`${U}#chat`); await click(p, "In the shop");
+  await p.getByText("Claude is not available here").waitFor();
+  await p.evaluate(() => {
+    window.asked = [];
+    const turn = (lb, correction) => ({ lb, translation: "T", correction, hints: [{ lb: "Jo", translation: "Yes" }] });
+    window.claude = { use: async () => ({ json: async (m) => {
+      window.asked.push(m);
+      if (window.asked.length === 2) throw { code: "rate_limited" };
+      return m.length === 1 ? turn("Moien! Wat ass de Präis?", null) : turn("Merci!", { better: "Ech kafen <b>Brout</b>.", why: "Why" });
+    } }) };
+  });
+  await click(p, "Try again");
+  await p.getByRole("button", { name: "Listen: Präis" }).waitFor();
+  await p.getByText("Help me answer").click(); await p.getByRole("button", { name: /^Jo/ }).click();
+  await click(p, "Send"); await p.getByText("Limit reached").waitFor(); await click(p, "Try again");
+  await p.getByText("Ech kafen <b>Brout</b>.").waitFor(); await fits(p, "chat"); await shot("chat");
+  const roles = await p.evaluate(() => window.asked.at(-1).map((m) => m.role).join());
+  assert.equal(roles, "user,assistant,user");
   const q = await open();
   await q.goto(U);
   assert.match(await q.getByTestId("streak").innerText(), /^1-day/, "progress is kept");
@@ -100,7 +119,7 @@ try {
   await click(q, "Delete my profile"); await click(q, "Delete permanently");
   await q.getByText("Votre langue").first().waitFor();
   assert.deepEqual(errors, []);
-  console.log("ok    cards, speaking, exam, saved progress, deletion\nall passed");
+  console.log("ok    cards, speaking, exam, conversation, saved progress, deletion\nall passed");
 } catch (e) {
   console.log("FAIL ", e.message, errors); if (SHOTS) await p.screenshot({ path: `${SHOTS}/p-fail.png` });
   process.exitCode = 1;
