@@ -1,0 +1,589 @@
+{
+ "_note": "Luxembourgish is never written here: words and sentences are referenced by LOD id/exact text and filled in by scripts/build_content.py. Titles, grammar notes and sentence translations were written for this app and have not been reviewed by a teacher.",
+ "lessons": [
+  {
+   "id": "a1-1",
+   "title": {
+    "fr": "Saluer",
+    "en": "Greetings",
+    "pt": "Cumprimentar",
+    "de": "Begrüßen"
+   },
+   "words": [
+    "MOIEN2UNI1",
+    "ADDI2UNI1",
+    "MERCI2UNI1",
+    "WANNECHGELIFT1UNI1",
+    "JO1UNI1",
+    "NEE1UNI1",
+    "NUMM1UNI1",
+    "OWEND1UNI1"
+   ],
+   "sentences": [
+    {
+     "lb": "moien, wéi geet et?",
+     "fr": "Bonjour, comment ça va ?",
+     "en": "Hello, how are you?",
+     "pt": "Olá, como está?",
+     "de": "Hallo, wie geht es?"
+    },
+    {
+     "lb": "gudden Owend, wéi geet et Iech?",
+     "fr": "Bonsoir, comment allez-vous ?",
+     "en": "Good evening, how are you? (polite)",
+     "pt": "Boa noite, como está o senhor / a senhora?",
+     "de": "Guten Abend, wie geht es Ihnen?"
+    },
+    {
+     "lb": "wéi heeschs du?",
+     "fr": "Comment t'appelles-tu ?",
+     "en": "What is your name?",
+     "pt": "Como te chamas?",
+     "de": "Wie heißt du?"
+    },
+    {
+     "lb": "pardon, ass dee Stull nach fräi?",
+     "fr": "Pardon, cette chaise est-elle encore libre ?",
+     "en": "Excuse me, is that chair still free?",
+     "pt": "Desculpe, essa cadeira ainda está livre?",
+     "de": "Entschuldigung, ist der Stuhl noch frei?"
+    }
+   ],
+   "grammar": {
+    "fr": "« du » s'emploie avec la famille, les amis et les enfants. Avec une personne que vous ne connaissez pas, employez la forme polie, comme « Iech » dans la deuxième phrase.",
+    "en": "Use “du” with family, friends and children. With people you do not know, use the polite form, as in “Iech” in the second sentence.",
+    "pt": "Use “du” com família, amigos e crianças. Com pessoas que não conhece, use a forma de cortesia, como “Iech” na segunda frase.",
+    "de": "„du“ sagt man zu Familie, Freunden und Kindern. Bei Unbekannten benutzt man die Höflichkeitsform, wie „Iech“ im zweiten Satz."
+   },
+   "sounds": [
+    {
+     "spelling": "ä",
+     "ipa": "æ",
+     "word": "ADDI2UNI1"
+    },
+    {
+     "spelling": "ee",
+     "ipa": "eː",
+     "word": "NEE1UNI1"
+    }
+   ]
+  },
+  {
+   "id": "a1-2",
+   "title": {
+    "fr": "Famille et logement",
+    "en": "Family and home",
+    "pt": "Família e casa",
+    "de": "Familie und Wohnen"
+   },
+   "words": [
+    "MAMM1UNI1",
+    "PAPP1UNI1",
+    "BRUDDER1UNI1",
+    "SCHWESTER1UNI1",
+    "FAMILL1UNI1",
+    "WUNNEN1UNI1",
+    "APPARTEMENT1UNI1",
+    "STAD1UNI1"
+   ],
+   "sentences": [
+    {
+     "lb": "mir wunnen an engem Appartement",
+     "fr": "Nous habitons dans un appartement",
+     "en": "We live in a flat",
+     "pt": "Moramos num apartamento",
+     "de": "Wir wohnen in einer Wohnung"
+    },
+    {
+     "lb": "meng Grousseltere wunnen an der Stad",
+     "fr": "Mes grands-parents habitent en ville",
+     "en": "My grandparents live in the city",
+     "pt": "Os meus avós moram na cidade",
+     "de": "Meine Großeltern wohnen in der Stadt"
+    },
+    {
+     "lb": "ech wunnen no bei der Schoul",
+     "fr": "J'habite près de l'école",
+     "en": "I live near the school",
+     "pt": "Moro perto da escola",
+     "de": "Ich wohne in der Nähe der Schule"
+    },
+    {
+     "lb": "mäi Papp schafft am ëffentlechen Déngscht",
+     "fr": "Mon père travaille dans la fonction publique",
+     "en": "My father works in the public service",
+     "pt": "O meu pai trabalha na função pública",
+     "de": "Mein Vater arbeitet im öffentlichen Dienst"
+    }
+   ],
+   "grammar": {
+    "fr": "Règle du n (Eifeler Regel) : le « n » final disparaît souvent devant une consonne, sauf devant d, t, z, n et h. Il reste devant une voyelle. Comparez « Grousseltere wunnen » (n supprimé devant w) et « wunnen an » (n conservé devant a).",
+    "en": "The n-rule (Eifeler Regel): a final “n” often disappears before a consonant, except before d, t, z, n and h. It stays before a vowel. Compare “Grousseltere wunnen” (n dropped before w) and “wunnen an” (n kept before a).",
+    "pt": "Regra do n (Eifeler Regel): o “n” final desaparece muitas vezes antes de consoante, exceto antes de d, t, z, n e h. Mantém-se antes de vogal. Compare “Grousseltere wunnen” (n suprimido antes de w) e “wunnen an” (n mantido antes de a).",
+    "de": "Die n-Regel (Eifeler Regel): Ein „n“ am Wortende entfällt oft vor einem Konsonanten, außer vor d, t, z, n und h. Vor einem Vokal bleibt es. Vergleichen Sie „Grousseltere wunnen“ (n entfällt vor w) und „wunnen an“ (n bleibt vor a)."
+   },
+   "sounds": [
+    {
+     "spelling": "ë",
+     "ipa": "ə",
+     "word": "SCHWESTER1UNI1"
+    },
+    {
+     "spelling": "aa / a",
+     "ipa": "aː",
+     "word": "STAD1UNI1"
+    }
+   ]
+  },
+  {
+   "id": "a1-3",
+   "title": {
+    "fr": "À table",
+    "en": "Food and drink",
+    "pt": "À mesa",
+    "de": "Essen und Trinken"
+   },
+   "words": [
+    "KAFFI1UNI1",
+    "TEI1UNI1",
+    "WAASSER2UNI1",
+    "MELLECH1UNI1",
+    "BROUT1UNI1",
+    "APEL1UNI1",
+    "DESCH1UNI1",
+    "DRENKEN1UNI1"
+   ],
+   "sentences": [
+    {
+     "lb": "setz nach zwee Telleren op den Dësch!",
+     "fr": "Mets encore deux assiettes sur la table !",
+     "en": "Put two more plates on the table!",
+     "pt": "Põe mais dois pratos na mesa!",
+     "de": "Stell noch zwei Teller auf den Tisch!"
+    },
+    {
+     "lb": "d'Bomi huet mir eng Taass Téi eropbruecht",
+     "fr": "Mamie m'a monté une tasse de thé",
+     "en": "Grandma brought me up a cup of tea",
+     "pt": "A avó trouxe-me uma chávena de chá cá acima",
+     "de": "Die Oma hat mir eine Tasse Tee heraufgebracht"
+    },
+    {
+     "lb": "elo hunn ech mäi Kaffi ëmgeschott!",
+     "fr": "Voilà que j'ai renversé mon café !",
+     "en": "Now I've spilt my coffee!",
+     "pt": "Agora entornei o meu café!",
+     "de": "Jetzt habe ich meinen Kaffee umgeschüttet!"
+    },
+    {
+     "lb": "ech hunn dat schwaarzt Brout am léifsten",
+     "fr": "C'est le pain noir que je préfère",
+     "en": "I like the dark bread best",
+     "pt": "O pão escuro é o de que mais gosto",
+     "de": "Ich mag das dunkle Brot am liebsten"
+    }
+   ],
+   "grammar": {
+    "fr": "L'article défini est « de » ou « den » au masculin (den Dësch) et « d' » au féminin, au neutre et au pluriel (d'Bomi). Le n de « den » suit la règle du n.",
+    "en": "The definite article is “de” or “den” for masculine nouns (den Dësch) and “d'” for feminine, neuter and plural nouns (d'Bomi). The n of “den” follows the n-rule.",
+    "pt": "O artigo definido é “de” ou “den” no masculino (den Dësch) e “d'” no feminino, neutro e plural (d'Bomi). O n de “den” segue a regra do n.",
+    "de": "Der bestimmte Artikel ist „de“ oder „den“ bei männlichen Wörtern (den Dësch) und „d'“ bei weiblichen, sächlichen und im Plural (d'Bomi). Das n von „den“ folgt der n-Regel."
+   },
+   "sounds": [
+    {
+     "spelling": "éi",
+     "ipa": "ɜɪ",
+     "word": "TEI1UNI1"
+    },
+    {
+     "spelling": "ou",
+     "ipa": "əʊ",
+     "word": "BROUT1UNI1"
+    }
+   ]
+  },
+  {
+   "id": "a1-4",
+   "title": {
+    "fr": "Se déplacer",
+    "en": "Getting around",
+    "pt": "Deslocar-se",
+    "de": "Unterwegs"
+   },
+   "words": [
+    "BUS1UNI1",
+    "TRAM1UNI1",
+    "ZUCH1UNI1",
+    "GARE1UNI1",
+    "STROOSS1UNI1",
+    "LENKS2UNI1",
+    "RIETS2UNI1",
+    "BILLJEE1UNI1"
+   ],
+   "sentences": [
+    {
+     "lb": "fiert dëse Bus op de Potaschbierg?",
+     "fr": "Ce bus va-t-il au Potaschbierg ?",
+     "en": "Does this bus go to Potaschbierg?",
+     "pt": "Este autocarro vai para Potaschbierg?",
+     "de": "Fährt dieser Bus zum Potaschbierg?"
+    },
+    {
+     "lb": "den Tram hält virun der Nationalbibliothéik",
+     "fr": "Le tram s'arrête devant la Bibliothèque nationale",
+     "en": "The tram stops in front of the National Library",
+     "pt": "O elétrico para em frente à Biblioteca Nacional",
+     "de": "Die Straßenbahn hält vor der Nationalbibliothek"
+    },
+    {
+     "lb": "fuer déi nächst Strooss lénks eran!",
+     "fr": "Prends la prochaine rue à gauche !",
+     "en": "Take the next street on the left!",
+     "pt": "Entra na próxima rua à esquerda!",
+     "de": "Fahr in die nächste Straße links hinein!"
+    },
+    {
+     "lb": "weess du zoufälleg, wéini deen nächste Bus kënnt?",
+     "fr": "Sais-tu par hasard quand arrive le prochain bus ?",
+     "en": "Do you happen to know when the next bus comes?",
+     "pt": "Sabes por acaso quando vem o próximo autocarro?",
+     "de": "Weißt du zufällig, wann der nächste Bus kommt?"
+    }
+   ],
+   "grammar": {
+    "fr": "Dans une phrase simple, le verbe est en deuxième position (den Tram hält …). Dans une question par oui ou non, il est en tête (fiert dëse Bus … ?).",
+    "en": "In a plain statement the verb comes second (den Tram hält …). In a yes/no question it comes first (fiert dëse Bus … ?).",
+    "pt": "Numa frase simples, o verbo fica em segundo lugar (den Tram hält …). Numa pergunta de sim ou não, vem primeiro (fiert dëse Bus … ?).",
+    "de": "Im einfachen Aussagesatz steht das Verb an zweiter Stelle (den Tram hält …). In einer Ja/Nein-Frage steht es am Anfang (fiert dëse Bus … ?)."
+   },
+   "sounds": [
+    {
+     "spelling": "ch",
+     "ipa": "χ",
+     "word": "ZUCH1UNI1"
+    },
+    {
+     "spelling": "é",
+     "ipa": "e",
+     "word": "LENKS2UNI1"
+    },
+    {
+     "spelling": "ie",
+     "ipa": "iə",
+     "word": "RIETS2UNI1"
+    }
+   ]
+  },
+  {
+   "id": "a1-5",
+   "title": {
+    "fr": "L'heure et les rendez-vous",
+    "en": "Time and appointments",
+    "pt": "Horas e marcações",
+    "de": "Uhrzeit und Termine"
+   },
+   "words": [
+    "AUER1UNI1",
+    "HAUT1UNI1",
+    "MUER1UNI1",
+    "MUERES1UNI1",
+    "OWES1UNI1",
+    "SONNDEG1UNI1",
+    "DOKTER1UNI1",
+    "RENDEZVOUS1UNI1"
+   ],
+   "sentences": [
+    {
+     "lb": "et ass schonn dräi Auer!",
+     "fr": "Il est déjà trois heures !",
+     "en": "It's already three o'clock!",
+     "pt": "Já são três horas!",
+     "de": "Es ist schon drei Uhr!"
+    },
+    {
+     "lb": "ruff mech muer um sechs Auer!",
+     "fr": "Appelle-moi demain à six heures !",
+     "en": "Call me tomorrow at six o'clock!",
+     "pt": "Liga-me amanhã às seis horas!",
+     "de": "Ruf mich morgen um sechs Uhr an!"
+    },
+    {
+     "lb": "d'Geschäft geet mueres um 10 Auer op",
+     "fr": "Le magasin ouvre à 10 heures le matin",
+     "en": "The shop opens at 10 in the morning",
+     "pt": "A loja abre às 10 da manhã",
+     "de": "Das Geschäft öffnet morgens um 10 Uhr"
+    },
+    {
+     "lb": "ass dëse Sonndeg Maart um Glacis?",
+     "fr": "Y a-t-il un marché au Glacis ce dimanche ?",
+     "en": "Is there a market at the Glacis this Sunday?",
+     "pt": "Há mercado no Glacis este domingo?",
+     "de": "Ist diesen Sonntag Markt auf dem Glacis?"
+    }
+   ],
+   "grammar": {
+    "fr": "Pour dire à quelle heure, employez « um » : um sechs Auer. Pour dire l'heure qu'il est : et ass … Auer.",
+    "en": "To say at what time, use “um”: um sechs Auer. To say what time it is: et ass … Auer.",
+    "pt": "Para dizer a que horas, use “um”: um sechs Auer. Para dizer que horas são: et ass … Auer.",
+    "de": "Den Zeitpunkt nennt man mit „um“: um sechs Auer. Die aktuelle Uhrzeit: et ass … Auer."
+   },
+   "sounds": [
+    {
+     "spelling": "au",
+     "ipa": "ɑʊ",
+     "word": "HAUT1UNI1"
+    },
+    {
+     "spelling": "ue",
+     "ipa": "uː",
+     "word": "MUER1UNI1"
+    }
+   ]
+  }
+ ],
+ "speaking": [
+  {
+   "lb": "meng Famill wunnt zënter jeehier hei an der Gemeng",
+   "for": "interview",
+   "fr": "Ma famille habite depuis toujours ici dans la commune",
+   "en": "My family has always lived here in the municipality",
+   "pt": "A minha família mora desde sempre aqui no município",
+   "de": "Meine Familie wohnt seit jeher hier in der Gemeinde"
+  },
+  {
+   "lb": "mir wunne scho sechs Joer an dëser Gemeng",
+   "for": "interview",
+   "fr": "Nous habitons déjà depuis six ans dans cette commune",
+   "en": "We have lived in this municipality for six years",
+   "pt": "Moramos neste município há já seis anos",
+   "de": "Wir wohnen schon sechs Jahre in dieser Gemeinde"
+  },
+  {
+   "lb": "ech schaffen als Erzéierin an enger Crèche",
+   "for": "interview",
+   "fr": "Je travaille comme éducatrice dans une crèche",
+   "en": "I work as a childcare worker in a nursery",
+   "pt": "Trabalho como educadora numa creche",
+   "de": "Ich arbeite als Erzieherin in einer Kinderkrippe"
+  },
+  {
+   "lb": "tiens, elo reent et",
+   "for": "picture",
+   "fr": "Tiens, il pleut maintenant",
+   "en": "Oh look, it's raining now",
+   "pt": "Olha, agora está a chover",
+   "de": "Schau an, jetzt regnet es"
+  },
+  {
+   "lb": "am Wanter sinn déi meescht Beem plakeg",
+   "for": "picture",
+   "fr": "En hiver, la plupart des arbres sont nus",
+   "en": "In winter most trees are bare",
+   "pt": "No inverno, a maioria das árvores está sem folhas",
+   "de": "Im Winter sind die meisten Bäume kahl"
+  },
+  {
+   "lb": "ech mengen, mir hätte besser, e Prabbeli matzehuelen",
+   "for": "picture",
+   "fr": "Je crois que nous ferions mieux d'emporter un parapluie",
+   "en": "I think we had better take an umbrella",
+   "pt": "Acho que é melhor levarmos um guarda-chuva",
+   "de": "Ich glaube, wir sollten besser einen Regenschirm mitnehmen"
+  }
+ ],
+ "listening": [
+  {
+   "lb": "vu leschtem Mëttwoch un ass d'Autobunn gespaart",
+   "answer": 1,
+   "q": {
+    "fr": "Que dit-on de l'autoroute ?",
+    "en": "What is said about the motorway?",
+    "pt": "O que se diz da autoestrada?",
+    "de": "Was wird über die Autobahn gesagt?"
+   },
+   "o": {
+    "fr": [
+     "Elle ouvre mercredi prochain",
+     "Elle est fermée depuis mercredi dernier",
+     "Il y a un accident"
+    ],
+    "en": [
+     "It opens next Wednesday",
+     "It has been closed since last Wednesday",
+     "There is an accident"
+    ],
+    "pt": [
+     "Abre na próxima quarta-feira",
+     "Está fechada desde a última quarta-feira",
+     "Há um acidente"
+    ],
+    "de": [
+     "Sie öffnet nächsten Mittwoch",
+     "Sie ist seit letztem Mittwoch gesperrt",
+     "Es gibt einen Unfall"
+    ]
+   }
+  },
+  {
+   "lb": "muer soll d'Wieder méi schlecht ginn",
+   "answer": 2,
+   "q": {
+    "fr": "Quel temps est annoncé pour demain ?",
+    "en": "What weather is expected tomorrow?",
+    "pt": "Que tempo se prevê para amanhã?",
+    "de": "Welches Wetter wird für morgen erwartet?"
+   },
+   "o": {
+    "fr": [
+     "Meilleur",
+     "Pareil",
+     "Moins bon"
+    ],
+    "en": [
+     "Better",
+     "The same",
+     "Worse"
+    ],
+    "pt": [
+     "Melhor",
+     "Igual",
+     "Pior"
+    ],
+    "de": [
+     "Besser",
+     "Gleich",
+     "Schlechter"
+    ]
+   }
+  },
+  {
+   "lb": "mir huele muer um 10 Auer de Bus, d'accord?",
+   "answer": 0,
+   "q": {
+    "fr": "Que propose la personne ?",
+    "en": "What does the speaker suggest?",
+    "pt": "O que propõe a pessoa?",
+    "de": "Was schlägt die Person vor?"
+   },
+   "o": {
+    "fr": [
+     "Prendre le bus demain à 10 heures",
+     "Prendre le train ce soir",
+     "Se retrouver dans 10 minutes"
+    ],
+    "en": [
+     "Taking the bus tomorrow at 10",
+     "Taking the train this evening",
+     "Meeting in 10 minutes"
+    ],
+    "pt": [
+     "Apanhar o autocarro amanhã às 10",
+     "Apanhar o comboio esta noite",
+     "Encontrar-se daqui a 10 minutos"
+    ],
+    "de": [
+     "Morgen um 10 Uhr den Bus zu nehmen",
+     "Heute Abend den Zug zu nehmen",
+     "Sich in 10 Minuten zu treffen"
+    ]
+   }
+  },
+  {
+   "lb": "bis elo huet d'Gemeng mech nach net zeréckgeruff",
+   "answer": 1,
+   "q": {
+    "fr": "Qu'est-ce que la commune n'a pas encore fait ?",
+    "en": "What has the municipality not done yet?",
+    "pt": "O que é que a câmara ainda não fez?",
+    "de": "Was hat die Gemeinde noch nicht getan?"
+   },
+   "o": {
+    "fr": [
+     "Envoyer une facture",
+     "Rappeler la personne",
+     "Ouvrir le guichet"
+    ],
+    "en": [
+     "Sent a bill",
+     "Called the person back",
+     "Opened the counter"
+    ],
+    "pt": [
+     "Enviar uma fatura",
+     "Voltar a ligar à pessoa",
+     "Abrir o balcão"
+    ],
+    "de": [
+     "Eine Rechnung geschickt",
+     "Die Person zurückgerufen",
+     "Den Schalter geöffnet"
+    ]
+   }
+  },
+  {
+   "lb": "de Weekend loosse mer d'Kanner owes méi laang op",
+   "answer": 2,
+   "q": {
+    "fr": "Que se passe-t-il le week-end ?",
+    "en": "What happens at the weekend?",
+    "pt": "O que acontece ao fim de semana?",
+    "de": "Was passiert am Wochenende?"
+   },
+   "o": {
+    "fr": [
+     "Les enfants dorment chez leurs grands-parents",
+     "Les enfants se lèvent tôt",
+     "Les enfants se couchent plus tard"
+    ],
+    "en": [
+     "The children sleep at their grandparents'",
+     "The children get up early",
+     "The children stay up later"
+    ],
+    "pt": [
+     "As crianças dormem em casa dos avós",
+     "As crianças levantam-se cedo",
+     "As crianças deitam-se mais tarde"
+    ],
+    "de": [
+     "Die Kinder schlafen bei den Großeltern",
+     "Die Kinder stehen früh auf",
+     "Die Kinder dürfen länger aufbleiben"
+    ]
+   }
+  },
+  {
+   "lb": "meng Schwëster schafft als Caissière an engem Supermarché",
+   "answer": 0,
+   "q": {
+    "fr": "Où travaille la sœur ?",
+    "en": "Where does the sister work?",
+    "pt": "Onde trabalha a irmã?",
+    "de": "Wo arbeitet die Schwester?"
+   },
+   "o": {
+    "fr": [
+     "Dans un supermarché",
+     "Dans une école",
+     "Dans un hôpital"
+    ],
+    "en": [
+     "In a supermarket",
+     "In a school",
+     "In a hospital"
+    ],
+    "pt": [
+     "Num supermercado",
+     "Numa escola",
+     "Num hospital"
+    ],
+    "de": [
+     "In einem Supermarkt",
+     "In einer Schule",
+     "In einem Krankenhaus"
+    ]
+   }
+  }
+ ]
+}

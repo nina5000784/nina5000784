@@ -1,0 +1,922 @@
+[
+ {
+  "id": "015da11f1211de5b933c830378b39240",
+  "kind": "sentence",
+  "lb": "ass dëse Sonndeg Maart um Glacis?",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/GLACIS1",
+  "audio": "015da11f1211de5b933c830378b39240"
+ },
+ {
+  "id": "0320aac8ce0c76f7c87673a5161e9c85",
+  "kind": "sentence",
+  "lb": "vu leschtem Mëttwoch un ass d'Autobunn gespaart",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/VUNUN1",
+  "audio": "0320aac8ce0c76f7c87673a5161e9c85"
+ },
+ {
+  "id": "0cd92553d9949b578287702aed5a48c2",
+  "kind": "sentence",
+  "lb": "den Tram hält virun der Nationalbibliothéik",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/NATIONALBIBLIOTHEIK2",
+  "audio": "0cd92553d9949b578287702aed5a48c2"
+ },
+ {
+  "id": "14931a6334b83cb9610f49db2bad7b3b",
+  "kind": "sentence",
+  "lb": "mir wunnen an engem Appartement",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/APPARTEMENT1",
+  "audio": "14931a6334b83cb9610f49db2bad7b3b"
+ },
+ {
+  "id": "187ad4ef047d74b7b075436655742704",
+  "kind": "sentence",
+  "lb": "mir huele muer um 10 Auer de Bus, d'accord?",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/DACCORD1",
+  "audio": "187ad4ef047d74b7b075436655742704"
+ },
+ {
+  "id": "1b3d09cd6408058d530540cd16c578a6",
+  "kind": "sentence",
+  "lb": "wéi heeschs du?",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/HEESCHEN1",
+  "audio": "1b3d09cd6408058d530540cd16c578a6"
+ },
+ {
+  "id": "2a4b39c4ff33058a6c705efad154784a",
+  "kind": "sentence",
+  "lb": "d'Bomi huet mir eng Taass Téi eropbruecht",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/EROPBRENGEN1",
+  "audio": "2a4b39c4ff33058a6c705efad154784a"
+ },
+ {
+  "id": "2bb4accaacf7d8e9eb8c69fac7e152cd",
+  "kind": "sentence",
+  "lb": "bis elo huet d'Gemeng mech nach net zeréckgeruff",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/ZERECKRUFFEN1",
+  "audio": "2bb4accaacf7d8e9eb8c69fac7e152cd"
+ },
+ {
+  "id": "375c87e4d49e739e79f0ba95523f4d6f",
+  "kind": "sentence",
+  "lb": "ech wunnen no bei der Schoul",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/NO2",
+  "audio": "375c87e4d49e739e79f0ba95523f4d6f"
+ },
+ {
+  "id": "397dba893b8f69a454824e69daa895ba",
+  "kind": "sentence",
+  "lb": "fiert dëse Bus op de Potaschbierg?",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/POTASCHBIERG1",
+  "audio": "397dba893b8f69a454824e69daa895ba"
+ },
+ {
+  "id": "3c4469535763eb030c54c80281aff481",
+  "kind": "sentence",
+  "lb": "ech schaffen als Erzéierin an enger Crèche",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/ERZEIERIN2",
+  "audio": "3c4469535763eb030c54c80281aff481"
+ },
+ {
+  "id": "566d5cc776bdb6b2dea7298c3bede7a9",
+  "kind": "sentence",
+  "lb": "tiens, elo reent et",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/TIENS1",
+  "audio": "566d5cc776bdb6b2dea7298c3bede7a9"
+ },
+ {
+  "id": "5dba49a4f00a5ccd349554b90b779452",
+  "kind": "sentence",
+  "lb": "meng Famill wunnt zënter jeehier hei an der Gemeng",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/JEEHIER1",
+  "audio": "5dba49a4f00a5ccd349554b90b779452"
+ },
+ {
+  "id": "66275c3d05e319a87d97de0eceb38ea1",
+  "kind": "sentence",
+  "lb": "ech hunn dat schwaarzt Brout am léifsten",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/BROUT1",
+  "audio": "66275c3d05e319a87d97de0eceb38ea1"
+ },
+ {
+  "id": "710a05dfe130178f8871a2feaa90113d",
+  "kind": "sentence",
+  "lb": "de Weekend loosse mer d'Kanner owes méi laang op",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/OPLOOSSEN1",
+  "audio": "710a05dfe130178f8871a2feaa90113d"
+ },
+ {
+  "id": "7afab7e69af1b7b2109c5b01e27da02f",
+  "kind": "sentence",
+  "lb": "setz nach zwee Telleren op den Dësch!",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/NACH1",
+  "audio": "7afab7e69af1b7b2109c5b01e27da02f"
+ },
+ {
+  "id": "8304f703682e4ee2215a3242e596020b",
+  "kind": "sentence",
+  "lb": "mäi Papp schafft am ëffentlechen Déngscht",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/DENGSCHT1",
+  "audio": "8304f703682e4ee2215a3242e596020b"
+ },
+ {
+  "id": "86597aa3b9387f1409a686da7920a53a",
+  "kind": "sentence",
+  "lb": "elo hunn ech mäi Kaffi ëmgeschott!",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/EMSCHEDDEN1",
+  "audio": "86597aa3b9387f1409a686da7920a53a"
+ },
+ {
+  "id": "8e1496a6512c01fa654a5e1760ca5034",
+  "kind": "sentence",
+  "lb": "muer soll d'Wieder méi schlecht ginn",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/MUER1, SOLLEN1",
+  "audio": "8e1496a6512c01fa654a5e1760ca5034"
+ },
+ {
+  "id": "9a4981c8b5b541ca3318b9a165f6c700",
+  "kind": "sentence",
+  "lb": "gudden Owend, wéi geet et Iech?",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/OWEND1",
+  "audio": "9a4981c8b5b541ca3318b9a165f6c700"
+ },
+ {
+  "id": "aa2e0aad7fe126cdb4409d81603e6d7e",
+  "kind": "sentence",
+  "lb": "d'Geschäft geet mueres um 10 Auer op",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/OPGOEN1",
+  "audio": "aa2e0aad7fe126cdb4409d81603e6d7e"
+ },
+ {
+  "id": "b32ec34b35b5844821d53686a1ed8bd3",
+  "kind": "sentence",
+  "lb": "et ass schonn dräi Auer!",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/SCHONN1",
+  "audio": "b32ec34b35b5844821d53686a1ed8bd3"
+ },
+ {
+  "id": "c690492340858cce56f9c210bf9f302d",
+  "kind": "sentence",
+  "lb": "pardon, ass dee Stull nach fräi?",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/PARDON2",
+  "audio": "c690492340858cce56f9c210bf9f302d"
+ },
+ {
+  "id": "d5b000c77916349e83ea92c4932794fb",
+  "kind": "sentence",
+  "lb": "am Wanter sinn déi meescht Beem plakeg",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/PLAKEG1",
+  "audio": "d5b000c77916349e83ea92c4932794fb"
+ },
+ {
+  "id": "d609e6de6c2f6fb58002d8ea0fda1644",
+  "kind": "sentence",
+  "lb": "ech mengen, mir hätte besser, e Prabbeli matzehuelen",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/BESSER1",
+  "audio": "d609e6de6c2f6fb58002d8ea0fda1644"
+ },
+ {
+  "id": "e222be85f616c553a5286a0bef7498cc",
+  "kind": "sentence",
+  "lb": "meng Schwëster schafft als Caissière an engem Supermarché",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/CAISSIERE1",
+  "audio": "e222be85f616c553a5286a0bef7498cc"
+ },
+ {
+  "id": "e7033f574888ded5aef8a3c44686b63e",
+  "kind": "sentence",
+  "lb": "meng Grousseltere wunnen an der Stad",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/AN3",
+  "audio": "e7033f574888ded5aef8a3c44686b63e"
+ },
+ {
+  "id": "f063bfbf89071523702ffef6b634461c",
+  "kind": "sentence",
+  "lb": "fuer déi nächst Strooss lénks eran!",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/NACHST1",
+  "audio": "f063bfbf89071523702ffef6b634461c"
+ },
+ {
+  "id": "f20e0cdaccb6c76c06f8720ac34ac7a9",
+  "kind": "sentence",
+  "lb": "moien, wéi geet et?",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/MOIEN2",
+  "audio": "f20e0cdaccb6c76c06f8720ac34ac7a9"
+ },
+ {
+  "id": "f563bdc298127bef8013dc9acfe96349",
+  "kind": "sentence",
+  "lb": "weess du zoufälleg, wéini deen nächste Bus kënnt?",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/ZOUFALLEG1",
+  "audio": "f563bdc298127bef8013dc9acfe96349"
+ },
+ {
+  "id": "f76835a51e7d7a8359442a7e11e4be8a",
+  "kind": "sentence",
+  "lb": "mir wunne scho sechs Joer an dëser Gemeng",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/WUNNEN1",
+  "audio": "f76835a51e7d7a8359442a7e11e4be8a"
+ },
+ {
+  "id": "fc02e487aafc2fb15a331778463d191a",
+  "kind": "sentence",
+  "lb": "ruff mech muer um sechs Auer!",
+  "ipa": null,
+  "translations": {},
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/RUFFEN1",
+  "audio": "fc02e487aafc2fb15a331778463d191a"
+ },
+ {
+  "id": "ADDI2UNI1",
+  "kind": "word",
+  "lb": "äddi",
+  "ipa": "ˈædiː",
+  "translations": {
+   "fr": "au revoir",
+   "en": "goodbye / bye",
+   "pt": "adeus / chau",
+   "de": "tschüss / auf Wiedersehen"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/ADDI2",
+  "audio": "addi2"
+ },
+ {
+  "id": "APEL1UNI1",
+  "kind": "word",
+  "lb": "Apel",
+  "ipa": "ˈaːpəl",
+  "translations": {
+   "fr": "pomme",
+   "en": "apple",
+   "pt": "maçã",
+   "de": "Apfel"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/APEL1",
+  "audio": "apel1"
+ },
+ {
+  "id": "APPARTEMENT1UNI1",
+  "kind": "word",
+  "lb": "Appartement",
+  "ipa": "ɑpɑʀtəmˈænt",
+  "translations": {
+   "fr": "appartement",
+   "en": "flat / apartment",
+   "pt": "apartamento / andar",
+   "de": "Wohnung / Etagenwohnung"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/APPARTEMENT1",
+  "audio": "appartement1"
+ },
+ {
+  "id": "AUER1UNI1",
+  "kind": "word",
+  "lb": "Auer",
+  "ipa": "ˈɑʊɐ",
+  "translations": {
+   "fr": "heure",
+   "en": "o'clock / time",
+   "pt": "hora",
+   "de": "Uhr"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/AUER1",
+  "audio": "auer1"
+ },
+ {
+  "id": "BILLJEE1UNI1",
+  "kind": "word",
+  "lb": "Billjee",
+  "ipa": "bˈiljeː",
+  "translations": {
+   "fr": "ticket / billet",
+   "en": "ticket",
+   "pt": "bilhete",
+   "de": "Eintrittskarte / Fahrkarte"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/BILLJEE1",
+  "audio": "billjee1"
+ },
+ {
+  "id": "BROUT1UNI1",
+  "kind": "word",
+  "lb": "Brout",
+  "ipa": "bʀəʊt",
+  "translations": {
+   "fr": "pain",
+   "en": "bread",
+   "pt": "pão",
+   "de": "Brot"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/BROUT1",
+  "audio": "brout1"
+ },
+ {
+  "id": "BRUDDER1UNI1",
+  "kind": "word",
+  "lb": "Brudder",
+  "ipa": "bʀˈudɐ",
+  "translations": {
+   "fr": "frère",
+   "en": "brother",
+   "pt": "irmão",
+   "de": "Bruder"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/BRUDDER1",
+  "audio": "brudder1"
+ },
+ {
+  "id": "BUS1UNI1",
+  "kind": "word",
+  "lb": "Bus",
+  "ipa": "bus",
+  "translations": {
+   "fr": "bus / car",
+   "en": "bus / coach",
+   "pt": "autocarro",
+   "de": "Bus"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/BUS1",
+  "audio": "bus1"
+ },
+ {
+  "id": "DESCH1UNI1",
+  "kind": "word",
+  "lb": "Dësch",
+  "ipa": "dəʃ",
+  "translations": {
+   "fr": "table",
+   "en": "table",
+   "pt": "mesa",
+   "de": "Tisch"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/DESCH1",
+  "audio": "desch1"
+ },
+ {
+  "id": "DOKTER1UNI1",
+  "kind": "word",
+  "lb": "Dokter",
+  "ipa": "dˈoktɐ",
+  "translations": {
+   "fr": "médecin",
+   "en": "doctor",
+   "pt": "médico",
+   "de": "Arzt"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/DOKTER1",
+  "audio": "dokter1"
+ },
+ {
+  "id": "DRENKEN1UNI1",
+  "kind": "word",
+  "lb": "drénken",
+  "ipa": "dʀˈeŋkən",
+  "translations": {
+   "fr": "boire",
+   "en": "to drink",
+   "pt": "beber",
+   "de": "trinken"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/DRENKEN1",
+  "audio": "drenken1"
+ },
+ {
+  "id": "FAMILL1UNI1",
+  "kind": "word",
+  "lb": "Famill",
+  "ipa": "fɑmˈil",
+  "translations": {
+   "fr": "famille",
+   "en": "family",
+   "pt": "família",
+   "de": "Familie"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/FAMILL1",
+  "audio": "famill1"
+ },
+ {
+  "id": "GARE1UNI1",
+  "kind": "word",
+  "lb": "Gare",
+  "ipa": "ɡaːʀ",
+  "translations": {
+   "fr": "gare",
+   "en": "(railway) station",
+   "pt": "estação (de caminho de ferro)",
+   "de": "Bahnhof"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/GARE1",
+  "audio": "gare1"
+ },
+ {
+  "id": "HAUT1UNI1",
+  "kind": "word",
+  "lb": "haut",
+  "ipa": "hɑʊt",
+  "translations": {
+   "fr": "aujourd'hui",
+   "en": "today",
+   "pt": "hoje",
+   "de": "heute"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/HAUT1",
+  "audio": "haut1"
+ },
+ {
+  "id": "JO1UNI1",
+  "kind": "word",
+  "lb": "jo",
+  "ipa": "jɔː",
+  "translations": {
+   "fr": "oui",
+   "en": "yes",
+   "pt": "sim",
+   "de": "ja"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/JO1",
+  "audio": "jo1"
+ },
+ {
+  "id": "KAFFI1UNI1",
+  "kind": "word",
+  "lb": "Kaffi",
+  "ipa": "kˈɑfiː",
+  "translations": {
+   "fr": "café",
+   "en": "coffee",
+   "pt": "café",
+   "de": "Kaffee"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/KAFFI1",
+  "audio": "kaffi1"
+ },
+ {
+  "id": "LENKS2UNI1",
+  "kind": "word",
+  "lb": "lénks",
+  "ipa": "leŋks",
+  "translations": {
+   "fr": "(à) gauche",
+   "en": "(to the) left",
+   "pt": "(à) esquerda",
+   "de": "links"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/LENKS2",
+  "audio": "lenks2"
+ },
+ {
+  "id": "MAMM1UNI1",
+  "kind": "word",
+  "lb": "Mamm",
+  "ipa": "mɑm",
+  "translations": {
+   "fr": "mère",
+   "en": "mother",
+   "pt": "mãe",
+   "de": "Mutter"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/MAMM1",
+  "audio": "mamm1"
+ },
+ {
+  "id": "MELLECH1UNI1",
+  "kind": "word",
+  "lb": "Mëllech",
+  "ipa": "mˈələɕ",
+  "translations": {
+   "fr": "lait",
+   "en": "milk",
+   "pt": "leite",
+   "de": "Milch"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/MELLECH1",
+  "audio": "mellech1"
+ },
+ {
+  "id": "MERCI2UNI1",
+  "kind": "word",
+  "lb": "merci",
+  "ipa": "mˈɛʀsiː",
+  "translations": {
+   "fr": "merci",
+   "en": "thank you / thanks",
+   "pt": "obrigado",
+   "de": "danke"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/MERCI2",
+  "audio": "merci2"
+ },
+ {
+  "id": "MOIEN2UNI1",
+  "kind": "word",
+  "lb": "moien",
+  "ipa": "mˈojən",
+  "translations": {
+   "fr": "bonjour",
+   "en": "good morning / good afternoon",
+   "pt": "bom dia / boa tarde",
+   "de": "guten Morgen / guten Tag"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/MOIEN2",
+  "audio": "moien2"
+ },
+ {
+  "id": "MUER1UNI1",
+  "kind": "word",
+  "lb": "muer",
+  "ipa": "muːɐ̯",
+  "translations": {
+   "fr": "demain",
+   "en": "tomorrow",
+   "pt": "amanhã",
+   "de": "morgen"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/MUER1",
+  "audio": "muer1"
+ },
+ {
+  "id": "MUERES1UNI1",
+  "kind": "word",
+  "lb": "mueres",
+  "ipa": "mˈuːɐ̯ʀəs",
+  "translations": {
+   "fr": "(le) matin",
+   "en": "in the morning / mornings",
+   "pt": "de manhã",
+   "de": "morgens / vormittags"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/MUERES1",
+  "audio": "mueres1"
+ },
+ {
+  "id": "NEE1UNI1",
+  "kind": "word",
+  "lb": "nee",
+  "ipa": "neː",
+  "translations": {
+   "fr": "non",
+   "en": "no",
+   "pt": "não",
+   "de": "nein"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/NEE1",
+  "audio": "nee1"
+ },
+ {
+  "id": "NUMM1UNI1",
+  "kind": "word",
+  "lb": "Numm",
+  "ipa": "num",
+  "translations": {
+   "fr": "nom",
+   "en": "name",
+   "pt": "nome",
+   "de": "Name"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/NUMM1",
+  "audio": "numm1"
+ },
+ {
+  "id": "OWEND1UNI1",
+  "kind": "word",
+  "lb": "Owend",
+  "ipa": "ˈoːvənt",
+  "translations": {
+   "fr": "soir / soirée",
+   "en": "evening",
+   "pt": "fim da tarde / noite",
+   "de": "Abend"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/OWEND1",
+  "audio": "owend1"
+ },
+ {
+  "id": "OWES1UNI1",
+  "kind": "word",
+  "lb": "owes",
+  "ipa": "ˈoːvəs",
+  "translations": {
+   "fr": "(le) soir",
+   "en": "in the evening / evenings",
+   "pt": "ao fim da tarde / à noite",
+   "de": "abends"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/OWES1",
+  "audio": "owes1"
+ },
+ {
+  "id": "PAPP1UNI1",
+  "kind": "word",
+  "lb": "Papp",
+  "ipa": "pɑp",
+  "translations": {
+   "fr": "père",
+   "en": "father",
+   "pt": "pai",
+   "de": "Vater"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/PAPP1",
+  "audio": "papp1"
+ },
+ {
+  "id": "RENDEZVOUS1UNI1",
+  "kind": "word",
+  "lb": "Rendez-vous",
+  "ipa": "ʀɑ̃ːdeːvˈuː",
+  "translations": {
+   "fr": "rendez-vous",
+   "en": "appointment",
+   "pt": "consulta (marcada) / encontro (profissional)",
+   "de": "Termin"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/RENDEZVOUS1",
+  "audio": "rendezvous1"
+ },
+ {
+  "id": "RIETS2UNI1",
+  "kind": "word",
+  "lb": "riets",
+  "ipa": "ʀiəts",
+  "translations": {
+   "fr": "(à) droite",
+   "en": "(to the) right / (on the) right",
+   "pt": "(à) direita",
+   "de": "rechts"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/RIETS2",
+  "audio": "riets2"
+ },
+ {
+  "id": "SCHWESTER1UNI1",
+  "kind": "word",
+  "lb": "Schwëster",
+  "ipa": "ʃwˈəstɐ",
+  "translations": {
+   "fr": "sœur",
+   "en": "sister",
+   "pt": "irmã",
+   "de": "Schwester"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/SCHWESTER1",
+  "audio": "schwester1"
+ },
+ {
+  "id": "SONNDEG1UNI1",
+  "kind": "word",
+  "lb": "Sonndeg",
+  "ipa": "zˈondəɕ",
+  "translations": {
+   "fr": "dimanche",
+   "en": "Sunday",
+   "pt": "domingo",
+   "de": "Sonntag"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/SONNDEG1",
+  "audio": "sonndeg1"
+ },
+ {
+  "id": "STAD1UNI1",
+  "kind": "word",
+  "lb": "Stad",
+  "ipa": "ʃtaːt",
+  "translations": {
+   "fr": "ville",
+   "en": "city / town",
+   "pt": "cidade",
+   "de": "Stadt"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/STAD1",
+  "audio": "stad1"
+ },
+ {
+  "id": "STROOSS1UNI1",
+  "kind": "word",
+  "lb": "Strooss",
+  "ipa": "ʃtʀoːs",
+  "translations": {
+   "fr": "rue / route",
+   "en": "street / road",
+   "pt": "rua / estrada",
+   "de": "Straße"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/STROOSS1",
+  "audio": "strooss1"
+ },
+ {
+  "id": "TEI1UNI1",
+  "kind": "word",
+  "lb": "Téi",
+  "ipa": "tɜɪ",
+  "translations": {
+   "fr": "thé",
+   "en": "tea",
+   "pt": "chá",
+   "de": "Tee"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/TEI1",
+  "audio": "tei1"
+ },
+ {
+  "id": "TRAM1UNI1",
+  "kind": "word",
+  "lb": "Tram",
+  "ipa": "tʀɑm",
+  "translations": {
+   "fr": "tram",
+   "en": "tram",
+   "pt": "(carro) elétrico",
+   "de": "Straßenbahn"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/TRAM1",
+  "audio": "tram1"
+ },
+ {
+  "id": "WAASSER2UNI1",
+  "kind": "word",
+  "lb": "Waasser",
+  "ipa": "vˈaːsɐ",
+  "translations": {
+   "fr": "eau",
+   "en": "water",
+   "pt": "água",
+   "de": "Wasser"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/WAASSER2",
+  "audio": "waasser2"
+ },
+ {
+  "id": "WANNECHGELIFT1UNI1",
+  "kind": "word",
+  "lb": "wannechgelift",
+  "ipa": "vɑnəɕɡəlˈift",
+  "translations": {
+   "fr": "s'il vous plaît / s'il te plaît",
+   "en": "please",
+   "pt": "se faz favor / por favor",
+   "de": "bitte"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/WANNECHGELIFT1",
+  "audio": "wannechgelift1"
+ },
+ {
+  "id": "WUNNEN1UNI1",
+  "kind": "word",
+  "lb": "wunnen",
+  "ipa": "vˈunən",
+  "translations": {
+   "fr": "habiter / avoir son domicile",
+   "en": "to live",
+   "pt": "morar / ter a sua residência",
+   "de": "wohnen / seinen Wohnsitz haben"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/WUNNEN1",
+  "audio": "wunnen1"
+ },
+ {
+  "id": "ZUCH1UNI1",
+  "kind": "word",
+  "lb": "Zuch",
+  "ipa": "tsuχ",
+  "translations": {
+   "fr": "train",
+   "en": "train",
+   "pt": "comboio",
+   "de": "Zug / Bahn"
+  },
+  "source": "LOD (CC0)",
+  "source_url": "https://lod.lu/artikel/ZUCH1",
+  "audio": "zuch1"
+ }
+]
