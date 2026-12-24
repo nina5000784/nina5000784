@@ -35,9 +35,9 @@ export async function seed(url: string) {
     }
     for (const [n, l] of spec.lessons.entries()) {
       await c.query(
-        `insert into lesson(id,level,position,title,body) values ($1,'A1',$2,$3,$4)
+        `insert into lesson(id,level,position,title,body) values ($1,$5,$2,$3,$4)
          on conflict (id) do update set title=excluded.title, body=excluded.body`,
-        [l.id, n + 1, l.title, { grammar: l.grammar, sounds: l.sounds }]);
+        [l.id, n + 1, l.title, { grammar: l.grammar, sounds: l.sounds }, l.level]);
       const ids = [...l.words, ...l.sentences.map((s: Tr) => id.get(s.lb))];
       for (const [i, t] of ids.entries())
         await c.query("insert into lesson_text values ($1,$2,$3) on conflict do nothing", [l.id, t, i]);

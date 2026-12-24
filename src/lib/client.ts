@@ -24,6 +24,20 @@ export async function flush() {
     }
   } catch { /* still offline */ } finally { flushing = false; }
 }
+const json = (url: string, body: unknown) => fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+export async function setConsent(kind: "record" | "luxasr", granted: boolean) {
+  if (!(await json("/api/consent", { kind, granted })).ok) throw new Error("consent");
+}
+export type ProfileInput = { lang: string; level: string; examDate: string | null; minutes: number };
+export async function saveProfile(p: ProfileInput): Promise<"ok" | "past_date" | "error"> {
+  try {
+    const r = await json("/api/learner", p);
+    return r.ok ? "ok" : (await r.json()).error === "past_date" ? "past_date" : "error";
+  } catch { return "error"; }
+}
+export const deleteProfile = async () => (await fetch("/api/learner", { method: "DELETE" }).catch(() => null))?.ok ?? false;
+/** Lessons can be kept offline only where a service worker is allowed. */
+export const canDownload = () => "caches" in window && "serviceWorker" in navigator;
 export const clearLocal = async () => {
   localStorage.removeItem(BOX);
   if ("caches" in window) for (const k of await caches.keys()) await caches.delete(k);

@@ -1,8 +1,8 @@
 "use client";
 import { useState } from "react";
-import { clearLocal } from "@/lib/client";
+import { clearLocal, deleteProfile, setConsent } from "@/lib/client";
 import { translator, type Lang } from "@/lib/i18n";
-import { setConsent, type Consents } from "./recorder";
+import type { Consents } from "./recorder";
 import { Button } from "./ui";
 
 export function DataControls({ lang, initial, asr }: { lang: Lang; initial: Consents; asr: boolean }) {
@@ -15,8 +15,7 @@ export function DataControls({ lang, initial, asr }: { lang: Lang; initial: Cons
     try { await setConsent(k, !c[k]); setC({ ...c, [k]: !c[k] }); } catch { setMsg(t("error")); }
   };
   const remove = async () => {
-    const r = await fetch("/api/learner", { method: "DELETE" }).catch(() => null);
-    if (!r?.ok) { setMsg(t("error")); return; }
+    if (!(await deleteProfile())) { setMsg(t("error")); return; }
     await clearLocal();
     // A full load, so nothing from the deleted profile stays in memory.
     window.location.assign(new URL("/", window.location.origin));

@@ -66,7 +66,8 @@
      "ipa": "eː",
      "word": "NEE1UNI1"
     }
-   ]
+   ],
+   "level": "A1"
   },
   {
    "id": "a1-2",
@@ -133,7 +134,8 @@
      "ipa": "aː",
      "word": "STAD1UNI1"
     }
-   ]
+   ],
+   "level": "A1"
   },
   {
    "id": "a1-3",
@@ -200,7 +202,8 @@
      "ipa": "əʊ",
      "word": "BROUT1UNI1"
     }
-   ]
+   ],
+   "level": "A1"
   },
   {
    "id": "a1-4",
@@ -272,7 +275,8 @@
      "ipa": "iə",
      "word": "RIETS2UNI1"
     }
-   ]
+   ],
+   "level": "A1"
   },
   {
    "id": "a1-5",
@@ -339,7 +343,348 @@
      "ipa": "uː",
      "word": "MUER1UNI1"
     }
-   ]
+   ],
+   "level": "A1"
+  },
+  {
+   "id": "a2-1",
+   "title": {
+    "fr": "Le travail",
+    "en": "Work",
+    "pt": "O trabalho",
+    "de": "Arbeit"
+   },
+   "words": [
+    "SCHAFFEN3UNI1",
+    "AARBECHT1UNI1",
+    "BERUFF1UNI1",
+    "BETRIB1UNI1",
+    "CHEF1UNI1",
+    "PAUS1UNI1",
+    "CONGE1UNI1",
+    "VERDENGEN1UNI1"
+   ],
+   "sentences": [
+    {
+     "lb": "meng nei Aarbecht ass ganz villsäiteg",
+     "fr": "Mon nouveau travail est très varié",
+     "en": "My new job is very varied",
+     "pt": "O meu novo trabalho é muito variado",
+     "de": "Meine neue Arbeit ist sehr vielseitig"
+    },
+    {
+     "lb": "ech schaffen zënter dem September an enger neier Boîte",
+     "fr": "Je travaille depuis septembre dans une nouvelle boîte",
+     "en": "I have been working at a new company since September",
+     "pt": "Trabalho desde setembro numa nova empresa",
+     "de": "Ich arbeite seit September in einer neuen Firma"
+    },
+    {
+     "lb": "de Chef wëllt, datt mir haut méi laang schaffen",
+     "fr": "Le chef veut que nous travaillions plus longtemps aujourd'hui",
+     "en": "The boss wants us to work longer today",
+     "pt": "O chefe quer que trabalhemos até mais tarde hoje",
+     "de": "Der Chef will, dass wir heute länger arbeiten"
+    },
+    {
+     "lb": "zënter leschter Woch hunn ech Congé",
+     "fr": "Je suis en congé depuis la semaine dernière",
+     "en": "I have been on leave since last week",
+     "pt": "Estou de férias desde a semana passada",
+     "de": "Seit letzter Woche habe ich Urlaub"
+    }
+   ],
+   "grammar": {
+    "fr": "Pour une situation qui dure encore, employez le présent avec « zënter » (depuis) : ech schaffen zënter dem September …",
+    "en": "For a situation that is still going on, use the present tense with “zënter” (since, for): ech schaffen zënter dem September …",
+    "pt": "Para uma situação que ainda dura, use o presente com “zënter” (desde, há): ech schaffen zënter dem September …",
+    "de": "Für etwas, das noch andauert, benutzt man die Gegenwart mit „zënter“ (seit): ech schaffen zënter dem September …"
+   },
+   "sounds": [
+    {
+     "spelling": "ch",
+     "ipa": "ɕ",
+     "word": "AARBECHT1UNI1"
+    },
+    {
+     "spelling": "au",
+     "ipa": "ɑʊ",
+     "word": "PAUS1UNI1"
+    }
+   ],
+   "level": "A2"
+  },
+  {
+   "id": "a2-2",
+   "title": {
+    "fr": "La santé",
+    "en": "Health",
+    "pt": "A saúde",
+    "de": "Gesundheit"
+   },
+   "words": [
+    "KRANK1UNI1",
+    "MIDD1UNI1",
+    "KAPP1UNI1",
+    "FEIWER1UNI1",
+    "APDIKT1UNI1",
+    "SPIDOL1UNI1",
+    "MEDIKAMENT1UNI1",
+    "REZEPT1UNI1"
+   ],
+   "sentences": [
+    {
+     "lb": "ech hunn zënter dräi Deeg permanent Kappwéi",
+     "fr": "J'ai constamment mal à la tête depuis trois jours",
+     "en": "I have had a constant headache for three days",
+     "pt": "Há três dias que tenho dores de cabeça constantes",
+     "de": "Ich habe seit drei Tagen ständig Kopfschmerzen"
+    },
+    {
+     "lb": "ech sinn esou midd, ech penne bal an",
+     "fr": "Je suis si fatigué(e) que je m'endors presque",
+     "en": "I'm so tired, I'm almost falling asleep",
+     "pt": "Estou com tanto sono que quase adormeço",
+     "de": "Ich bin so müde, ich schlafe fast ein"
+    },
+    {
+     "lb": "du hues Féiwer, also gees de an d'Bett!",
+     "fr": "Tu as de la fièvre, donc tu vas au lit !",
+     "en": "You have a temperature, so you're going to bed!",
+     "pt": "Tens febre, por isso vais para a cama!",
+     "de": "Du hast Fieber, also gehst du ins Bett!"
+    },
+    {
+     "lb": "wësst Dir, wou heierëmmer eng Apdikt ass?",
+     "fr": "Savez-vous où il y a une pharmacie par ici ?",
+     "en": "Do you know where there is a pharmacy around here?",
+     "pt": "Sabe onde há uma farmácia por aqui?",
+     "de": "Wissen Sie, wo hier in der Nähe eine Apotheke ist?"
+    }
+   ],
+   "grammar": {
+    "fr": "Une douleur ou de la fièvre s'exprime avec « hunn » (avoir), comme dans « ech hunn … Kappwéi ». Un état s'exprime avec « sinn » (être), comme dans « ech sinn esou midd ».",
+    "en": "Pain or a temperature goes with “hunn” (to have), as in “ech hunn … Kappwéi”. A state goes with “sinn” (to be), as in “ech sinn esou midd”.",
+    "pt": "Dor ou febre usa “hunn” (ter), como em “ech hunn … Kappwéi”. Um estado usa “sinn” (ser/estar), como em “ech sinn esou midd”.",
+    "de": "Schmerzen oder Fieber stehen mit „hunn“ (haben), wie in „ech hunn … Kappwéi“. Ein Zustand steht mit „sinn“ (sein), wie in „ech sinn esou midd“."
+   },
+   "sounds": [
+    {
+     "spelling": "éi",
+     "ipa": "ɜɪ",
+     "word": "FEIWER1UNI1"
+    },
+    {
+     "spelling": "i",
+     "ipa": "i",
+     "word": "MIDD1UNI1"
+    }
+   ],
+   "level": "A2"
+  },
+  {
+   "id": "a2-3",
+   "title": {
+    "fr": "Les achats",
+    "en": "Shopping",
+    "pt": "Compras",
+    "de": "Einkaufen"
+   },
+   "words": [
+    "KAFEN1UNI1",
+    "BUTTEK1UNI1",
+    "MAART1UNI1",
+    "PRAIS1UNI1",
+    "DEIER2UNI1",
+    "BELLEG1UNI1",
+    "BEZUELEN1UNI1",
+    "GELD1UNI1"
+   ],
+   "sentences": [
+    {
+     "lb": "bezuelt Der boer oder mat der Kaart?",
+     "fr": "Payez-vous en espèces ou par carte ?",
+     "en": "Are you paying cash or by card?",
+     "pt": "Paga em dinheiro ou com cartão?",
+     "de": "Zahlen Sie bar oder mit Karte?"
+    },
+    {
+     "lb": "dësen ass méi bëlleg ewéi deen do",
+     "fr": "Celui-ci est moins cher que celui-là",
+     "en": "This one is cheaper than that one",
+     "pt": "Este é mais barato do que aquele",
+     "de": "Dieser ist billiger als der da"
+    },
+    {
+     "lb": "an deem Buttek ass d'Uebst vill ze deier",
+     "fr": "Dans ce magasin, les fruits sont beaucoup trop chers",
+     "en": "Fruit is far too expensive in that shop",
+     "pt": "Nessa loja a fruta é demasiado cara",
+     "de": "In dem Laden ist das Obst viel zu teuer"
+    },
+    {
+     "lb": "bréng nach e Liter Mëllech aus dem Buttek mat!",
+     "fr": "Rapporte encore un litre de lait du magasin !",
+     "en": "Bring another litre of milk back from the shop!",
+     "pt": "Traz mais um litro de leite da loja!",
+     "de": "Bring noch einen Liter Milch aus dem Laden mit!"
+    }
+   ],
+   "grammar": {
+    "fr": "Pour comparer, employez « méi » + adjectif + « ewéi » : méi bëlleg ewéi deen do. « ze » devant un adjectif signifie « trop » : ze deier.",
+    "en": "To compare, use “méi” + adjective + “ewéi”: méi bëlleg ewéi deen do. “ze” before an adjective means “too”: ze deier.",
+    "pt": "Para comparar, use “méi” + adjetivo + “ewéi”: méi bëlleg ewéi deen do. “ze” antes de um adjetivo significa “demasiado”: ze deier.",
+    "de": "Zum Vergleichen benutzt man „méi“ + Adjektiv + „ewéi“: méi bëlleg ewéi deen do. „ze“ vor einem Adjektiv heißt „zu“: ze deier."
+   },
+   "sounds": [
+    {
+     "spelling": "äi",
+     "ipa": "æːɪ",
+     "word": "PRAIS1UNI1"
+    },
+    {
+     "spelling": "ue",
+     "ipa": "uə",
+     "word": "BEZUELEN1UNI1"
+    }
+   ],
+   "level": "A2"
+  },
+  {
+   "id": "a2-4",
+   "title": {
+    "fr": "Le logement",
+    "en": "At home",
+    "pt": "Em casa",
+    "de": "Zu Hause"
+   },
+   "words": [
+    "HAUS1UNI1",
+    "WUNNENG1UNI1",
+    "ZEMMER1UNI1",
+    "KICHEN1UNI1",
+    "GAART1UNI1",
+    "FENSTER1UNI1",
+    "SCHLESSEL1UNI1",
+    "NOPER1UNI1"
+   ],
+   "sentences": [
+    {
+     "lb": "eist Haus ass méi kleng ewéi äert",
+     "fr": "Notre maison est plus petite que la vôtre",
+     "en": "Our house is smaller than yours",
+     "pt": "A nossa casa é mais pequena do que a vossa",
+     "de": "Unser Haus ist kleiner als eures"
+    },
+    {
+     "lb": "ech hu keng Anung, wou de Schlëssel läit",
+     "fr": "Je n'ai aucune idée d'où se trouve la clé",
+     "en": "I have no idea where the key is",
+     "pt": "Não faço ideia onde está a chave",
+     "de": "Ich habe keine Ahnung, wo der Schlüssel liegt"
+    },
+    {
+     "lb": "hues de de Schlëssel vläicht an der Täsch?",
+     "fr": "Tu as peut-être la clé dans ta poche ?",
+     "en": "Is the key in your pocket, perhaps?",
+     "pt": "Tens talvez a chave no bolso?",
+     "de": "Hast du den Schlüssel vielleicht in der Tasche?"
+    },
+    {
+     "lb": "maach d'Fënster zou, wannechgelift, et ass mer kal!",
+     "fr": "Ferme la fenêtre, s'il te plaît, j'ai froid !",
+     "en": "Close the window, please, I'm cold!",
+     "pt": "Fecha a janela, por favor, tenho frio!",
+     "de": "Mach bitte das Fenster zu, mir ist kalt!"
+    }
+   ],
+   "grammar": {
+    "fr": "Dans une subordonnée (après « wou », « datt », …), le verbe se place à la fin : …, wou de Schlëssel läit.",
+    "en": "In a subordinate clause (after “wou”, “datt” and so on) the verb goes to the end: …, wou de Schlëssel läit.",
+    "pt": "Numa oração subordinada (depois de “wou”, “datt”, etc.) o verbo vai para o fim: …, wou de Schlëssel läit.",
+    "de": "Im Nebensatz (nach „wou“, „datt“ usw.) steht das Verb am Ende: …, wou de Schlëssel läit."
+   },
+   "sounds": [
+    {
+     "spelling": "ë",
+     "ipa": "ə",
+     "word": "SCHLESSEL1UNI1"
+    },
+    {
+     "spelling": "au",
+     "ipa": "æːʊ",
+     "word": "HAUS1UNI1"
+    }
+   ],
+   "level": "A2"
+  },
+  {
+   "id": "a2-5",
+   "title": {
+    "fr": "Météo et vacances",
+    "en": "Weather and holidays",
+    "pt": "Tempo e férias",
+    "de": "Wetter und Ferien"
+   },
+   "words": [
+    "WIEDER1UNI1",
+    "SONN1UNI1",
+    "REEN1UNI1",
+    "KAL1UNI1",
+    "WAARM1UNI1",
+    "SUMMER1UNI1",
+    "WANTER1UNI1",
+    "VAKANZ1UNI1"
+   ],
+   "sentences": [
+    {
+     "lb": "knäpp däi Mantel zou, et ass kal dobaussen!",
+     "fr": "Boutonne ton manteau, il fait froid dehors !",
+     "en": "Button up your coat, it's cold outside!",
+     "pt": "Abotoa o casaco, está frio lá fora!",
+     "de": "Knöpf deinen Mantel zu, es ist kalt draußen!"
+    },
+    {
+     "lb": "am Hierscht ginn d'Deeg méi kuerz",
+     "fr": "En automne, les jours raccourcissent",
+     "en": "In autumn the days get shorter",
+     "pt": "No outono os dias ficam mais curtos",
+     "de": "Im Herbst werden die Tage kürzer"
+    },
+    {
+     "lb": "mir maachen dëst Joer Vakanz um Mier",
+     "fr": "Cette année, nous passons les vacances à la mer",
+     "en": "We're spending our holiday by the sea this year",
+     "pt": "Este ano passamos férias à beira-mar",
+     "de": "Wir machen dieses Jahr Urlaub am Meer"
+    },
+    {
+     "lb": "solle mer e bësse Musek umaachen?",
+     "fr": "On met un peu de musique ?",
+     "en": "Shall we put some music on?",
+     "pt": "Pomos um pouco de música?",
+     "de": "Sollen wir ein bisschen Musik anmachen?"
+    }
+   ],
+   "grammar": {
+    "fr": "Si la phrase commence par un moment, le verbe reste en deuxième position et le sujet vient après : am Hierscht ginn d'Deeg méi kuerz.",
+    "en": "If the sentence starts with a time, the verb stays second and the subject follows it: am Hierscht ginn d'Deeg méi kuerz.",
+    "pt": "Se a frase começa por um momento, o verbo fica em segundo lugar e o sujeito vem depois: am Hierscht ginn d'Deeg méi kuerz.",
+    "de": "Beginnt der Satz mit einer Zeitangabe, bleibt das Verb an zweiter Stelle und das Subjekt folgt: am Hierscht ginn d'Deeg méi kuerz."
+   },
+   "sounds": [
+    {
+     "spelling": "ie",
+     "ipa": "iə",
+     "word": "WIEDER1UNI1"
+    },
+    {
+     "spelling": "aa",
+     "ipa": "aː",
+     "word": "WAARM1UNI1"
+    }
+   ],
+   "level": "A2"
   }
  ],
  "speaking": [

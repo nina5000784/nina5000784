@@ -1,10 +1,11 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { luxDay, saveProgress } from "@/lib/client";
+import { canDownload, luxDay, saveProgress } from "@/lib/client";
+import { clipUrl } from "@/lib/clip";
 import type { Lesson, Text } from "@/lib/content";
 import { translator, type Lang } from "@/lib/i18n";
-import { AudioButton, clipUrl } from "./audio";
+import { AudioButton } from "./audio";
 import { Recorder, type Consents } from "./recorder";
 import { TextRow } from "./text-row";
 import { Button, Card, H1, H2, Note } from "./ui";
@@ -62,8 +63,8 @@ export function LessonView({ lesson, lang, consents, asr }: { lesson: Lesson; la
           {step === 2 && <>
             <Card><H2>{t("grammar")}</H2><p className="mb-3 text-lg">{lesson.grammar}</p><Note>{t("noteUnreviewed")}</Note></Card>
             <Card><H2>{t("sounds")}</H2><p className="mb-2">{t("soundsHint")}</p>
-              <ul>{lesson.sounds.map((s) => <li key={s.spelling} className="flex items-center gap-4 border-b border-sand py-3 last:border-0">
-                <span className="w-20 shrink-0 text-2xl font-bold text-brick-deep"><span lang="lb">{s.spelling}</span><span className="block font-ipa text-base text-muted">[{s.ipa}]</span></span>
+              <ul>{lesson.sounds.map((s) => <li key={s.spelling} className="flex flex-wrap items-center justify-end gap-x-3 gap-y-2 border-b border-sand py-3 last:border-0">
+                <span className="w-14 shrink-0 text-2xl font-bold text-brick-deep"><span lang="lb">{s.spelling}</span><span className="block font-ipa text-base text-muted">[{s.ipa}]</span></span>
                 <span lang="lb" className="flex-1 text-xl font-bold">{s.word.lb}</span><AudioButton clip={s.word.audio} label={s.word.lb} t={t} /></li>)}</ul></Card>
           </>}
           {step === 3 && <Card><H2>{t("listening")}</H2><ol className="space-y-6">
@@ -92,7 +93,7 @@ function Offline({ lesson, lang }: { lesson: Lesson; lang: Lang }) {
   const [s, setS] = useState<"idle" | "busy" | "ok" | "error">("idle");
   const [able, setAble] = useState(false);
   useEffect(() => {
-    if (!("caches" in window) || !("serviceWorker" in navigator)) return;
+    if (!canDownload()) return;
     caches.open("moien-lessons-v1").then((c) => c.match(location.origin + location.pathname)).then((r) => { setAble(true); if (r) setS("ok"); });
   }, []);
   const save = async () => {

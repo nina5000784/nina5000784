@@ -11,7 +11,9 @@
     "migrate": "tsx --env-file=.env scripts/migrate.ts",
     "typecheck": "next typegen && tsc --noEmit",
     "seed": "tsx --env-file=.env scripts/seed.ts",
-    "test:e2e": "node tests/e2e/run.mjs"
+    "test:e2e": "node tests/e2e/run.mjs",
+    "build:preview": "node scripts/build_preview.mjs",
+    "test:preview": "node tests/e2e/preview.mjs"
   },
   "dependencies": {
     "next": "16.5.3",
@@ -26,6 +28,7 @@
     "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "esbuild": "^0.28.2",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
     "playwright-core": "^1.63.0",

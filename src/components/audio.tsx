@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { clipUrl } from "@/lib/clip";
 import type { Audio as Clip } from "@/lib/content";
 import type { T } from "@/lib/i18n";
 
@@ -8,7 +9,6 @@ export function pickType(types: string[]) {
   const a = document.createElement("audio");
   return types.find((t) => a.canPlayType(t === "audio/ogg" ? 'audio/ogg; codecs="vorbis"' : t)) ?? types[0];
 }
-export const clipUrl = (id: string, type: string) => `/api/audio/${id}?t=${encodeURIComponent(type)}`;
 
 export function AudioButton({ clip, label, t, big = false, onPlay }: { clip: Clip | null; label: string; t: T; big?: boolean; onPlay?: () => void }) {
   const ref = useRef<HTMLAudioElement | null>(null);

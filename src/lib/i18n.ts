@@ -35,8 +35,8 @@ const S = {
   days: ["{n} j", "{n} d", "{n} d", "{n} T"],
   min: ["{n} min", "{n} min", "{n} min", "{n} Min."],
   lesson: ["Leçon", "Lesson", "Lição", "Lektion"],
-  lessonsA1: ["Leçons A1", "A1 lessons", "Lições A1", "A1-Lektionen"],
-  moreLessons: ["Cette première version contient 5 leçons A1. A2 et B1 ne sont pas encore disponibles.", "This first version has 5 A1 lessons. A2 and B1 are not available yet.", "Esta primeira versão tem 5 lições A1. A2 e B1 ainda não estão disponíveis.", "Diese erste Version hat 5 A1-Lektionen. A2 und B1 gibt es noch nicht."],
+  lessonsOf: ["Leçons {l}", "{l} lessons", "Lições {l}", "{l}-Lektionen"],
+  moreLessons: ["Le niveau A2 est notre estimation. Il n'y a pas encore de leçons B1.", "The A2 level is our own estimate. There are no B1 lessons yet.", "O nível A2 é uma estimativa nossa. Ainda não há lições B1.", "Das Niveau A2 ist unsere Einschätzung. B1-Lektionen gibt es noch nicht."],
   done: ["Terminée", "Done", "Concluída", "Fertig"],
   streak: ["{n} jours de suite", "{n}-day streak", "{n} dias seguidos", "{n} Tage in Folge"],
   skills: ["Progression", "Progress", "Progresso", "Fortschritt"],
@@ -147,6 +147,7 @@ const S = {
   downloading: ["Téléchargement…", "Downloading…", "A descarregar…", "Wird geladen …"],
   downloaded: ["Disponible hors ligne", "Available offline", "Disponível offline", "Offline verfügbar"],
   dlError: ["Échec du téléchargement", "Download failed", "Falha ao descarregar", "Download fehlgeschlagen"],
+  testNotice: ["Version de test : votre progression reste dans ce navigateur.", "Test version: your progress stays in this browser.", "Versão de teste: o seu progresso fica neste navegador.", "Testversion: Ihr Fortschritt bleibt in diesem Browser."],
   error: ["Une erreur s'est produite. Réessayez.", "Something went wrong. Try again.", "Ocorreu um erro. Tente de novo.", "Etwas ist schiefgelaufen. Versuchen Sie es erneut."],
   pastDate: ["Choisissez une date à venir.", "Choose a future date.", "Escolha uma data futura.", "Wählen Sie ein Datum in der Zukunft."],
 } as const satisfies Record<string, readonly [string, string, string, string]>;

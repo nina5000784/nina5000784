@@ -1,6 +1,7 @@
 "use client";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { saveProfile } from "@/lib/client";
 import { LANGS, LANG_NAMES, translator, type Lang } from "@/lib/i18n";
 import type { Level } from "@/lib/plan";
 import { Button, Note } from "./ui";
@@ -15,11 +16,9 @@ export function ProfileForm({ init, isNew }: { init: Init; isNew: boolean }) {
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
     setBusy(true); setMsg("");
-    try {
-      const r = await fetch("/api/learner", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(f) });
-      if (!r.ok) setMsg(t((await r.json()).error === "past_date" ? "pastDate" : "error"));
-      else { if (!isNew) setMsg(t("saved")); router.refresh(); }
-    } catch { setMsg(t("error")); }
+    const r = await saveProfile(f);
+    if (r === "ok") { if (!isNew) setMsg(t("saved")); router.refresh(); }
+    else setMsg(t(r === "past_date" ? "pastDate" : "error"));
     setBusy(false);
   };
   const radio = "flex min-h-12 cursor-pointer items-center gap-3 rounded-2xl border-2 border-sand bg-white px-4 has-checked:border-pine has-checked:bg-pine/8 has-checked:font-semibold has-focus-visible:outline-3 has-focus-visible:outline-brick";

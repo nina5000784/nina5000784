@@ -6,7 +6,7 @@ export default function Offline() {
       <p lang="en">No connection. Lessons you kept offline still open.</p>
       <p lang="pt">Sem ligação. As lições guardadas offline continuam acessíveis.</p>
       <p lang="de">Keine Verbindung. Offline gespeicherte Lektionen sind weiter verfügbar.</p>
-      <ul className="space-y-2">{[1, 2, 3, 4, 5].map((n) => <li key={n}><a className="font-semibold underline" href={`/lesson/a1-${n}`}>A1 · {n}</a></li>)}</ul>
+      <ul className="space-y-2">{["a1", "a2"].flatMap((l) => [1, 2, 3, 4, 5].map((n) => <li key={l + n}><a className="font-semibold underline" href={`/lesson/${l}-${n}`}>{l.toUpperCase()} · {n}</a></li>))}</ul>
     </div>
   );
 }

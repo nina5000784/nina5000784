@@ -40,3 +40,7 @@ The LuxASR site asks anyone integrating it into an application to contact the Un
 ## Exam rules
 
 All in `src/config/exam.ts`, each with its source and last-checked date. The fee has not been verified on guichet.lu.
+
+## Test version without a server
+
+`npm run build && npm run build:preview` writes `dist-preview/`: one page with the same lessons, cards, speaking and mock exam. Progress stays in the visitor's browser. It has no accounts, offline mode, teacher page or transcript check. `npm run test:preview` checks it at phone width.

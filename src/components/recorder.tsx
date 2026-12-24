@@ -1,12 +1,11 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { setConsent } from "@/lib/client";
 import { compare, type Diff } from "@/lib/compare";
 import type { T } from "@/lib/i18n";
 import { Button, Note } from "./ui";
 
 export type Consents = { record: boolean; luxasr: boolean };
-export const setConsent = (kind: "record" | "luxasr", granted: boolean) =>
-  fetch("/api/consent", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ kind, granted }) }).then((r) => { if (!r.ok) throw new Error("consent"); });
 
 /** Records to memory only. The sound is dropped when the learner deletes it or leaves the page. */
 export function Recorder({ t, consents, asr, target, onRecorded }: { t: T; consents: Consents; asr: boolean; target?: string; onRecorded?: () => void }) {
